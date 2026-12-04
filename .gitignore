@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# DEC-004 : données confidentielles, stockées sur Drive, jamais dans Git
+*-confidential/

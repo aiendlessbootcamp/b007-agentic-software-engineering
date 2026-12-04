@@ -26,3 +26,6 @@ Avant de passer à autre chose : [`.agents/workflows/aieb-end-of-cycle.md`](.age
 
 ## 6. Résilience active
 Un agent ne se contente jamais de signaler un problème : **cause**, **correctif**, **prévention**.
+
+## Données confidentielles (DEC-004)
+Les données personnelles d'apprenants, de paiements et du personnel vont uniquement dans des dossiers dont le nom finit par -confidential. Ces dossiers sont ignorés par Git et bloqués par le hook .githooks/pre-commit ; la référence est le miroir Drive « AI ENDLESS BOOTCAMP ». Après un clone : git config core.hooksPath .githooks

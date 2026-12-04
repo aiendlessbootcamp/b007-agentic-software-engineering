@@ -1,0 +1,9 @@
+#!/bin/sh
+# AIEB DEC-004 : aucune donnée confidentielle dans Git
+files=$(git diff --cached --name-only --diff-filter=ACMR | grep -E '(^|/)[^/]*-confidential/')
+if [ -n "$files" ]; then
+  echo "Commit refusé (DEC-004) : ces fichiers viennent d'un dossier *-confidential. Ces données vivent sur Drive." >&2
+  echo "$files" >&2
+  exit 1
+fi
+exit 0
